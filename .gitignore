@@ -1,0 +1,7 @@
+.env
+Tema3/
+__pycache__/
+*.pyc
+*.pdf
+credentials.json
+token.json
